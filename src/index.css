@@ -1,0 +1,82 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+/* Ümumi App stili */
+.app {
+  background-color: #f0f0f0;
+  color: #333;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Dark Mode */
+.app.dark {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+/* Toggle button */
+.toggle-btn {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #ddd;
+  transition: background-color 0.3s;
+}
+
+.app.dark .toggle-btn {
+  background-color: #444;
+  color: #f0f0f0;
+}
+
+/* Search Bar */
+.search-bar {
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  padding: 8px;
+  width: 70%;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.app.dark .search-bar input {
+  background-color: #333;
+  color: #f0f0f0;
+  border: 1px solid #555;
+}
+
+.search-bar button {
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+}
+
+/* Weather Card */
+.weather-card {
+  background-color: #fff;
+  color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.app.dark .weather-card {
+  background-color: #333;
+  color: #f0f0f0;
+}
