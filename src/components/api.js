@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_KEY = "6d80b0596b3ffefa018fb8425b90d578";
+const API_KEY = import.meta.env.VITE_API_KEY;
 
 export async function fetchWeather(city) {
     try {
